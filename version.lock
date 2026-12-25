@@ -1,46 +1,34 @@
 {
-  "buildHash": "282277deb967a87dd6c0c8090572c055",
+  "buildHash": "4f2d968307acf7b7cf42c0f53179b00f",
   "jsApi": {
+    "apiAliases": {"src/Recess.mad#TimeSpanner a": "(a -> {})"},
     "apiInstances": [],
-    "apiAliases": {
-      "src/Recess.mad#TimeSpanner a": "(a -> {})"
-    },
     "apiInterfaces": {},
     "apiNames": {
-      "src/Recess.mad#wishInterval": "Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c a -> Wish c b",
-      "src/Recess.mad#clearTimeout": "TimerId -> {}",
-      "src/Recess.mad#wait": "Integer -> ({} -> {}) -> TimerId",
-      "src/Recess.mad#withIntervalOnComplete": "({} -> {}) -> Integer -> (({} -> {}) -> {}) -> {} -> {}",
-      "src/Recess.mad#setTimeout": "({} -> {}) -> Integer -> TimerId",
-      "src/Recess.mad#withInterval": "Integer -> (({} -> {}) -> {}) -> {} -> {}",
-      "src/Recess.mad#wishIntervalSource": "a -> Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c b"
+       "src/Recess.mad#clearTimeout": "TimerId -> {}",
+       "src/Recess.mad#setTimeout": "({} -> {}) -> Integer -> TimerId",
+       "src/Recess.mad#wait": "Integer -> ({} -> {}) -> TimerId",
+       "src/Recess.mad#wishInterval": "Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c a -> Wish c b",
+       "src/Recess.mad#wishIntervalSource": "a -> Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c b",
+       "src/Recess.mad#withInterval": "Integer -> (({} -> {}) -> {}) -> {} -> {}",
+       "src/Recess.mad#withIntervalOnComplete": "({} -> {}) -> Integer -> (({} -> {}) -> {}) -> {} -> {}"
     },
-    "apiTypes": {
-      "src/Recess.mad#TimerId": [
-        "TimerId"
-      ]
-    }
+    "apiTypes": {"src/Recess.mad#TimerId": ["TimerId"]}
   },
   "llvmApi": {
+    "apiAliases": {"src/Recess.mad#TimeSpanner a": "(a -> {})"},
     "apiInstances": [],
-    "apiAliases": {
-      "src/Recess.mad#TimeSpanner a": "(a -> {})"
-    },
     "apiInterfaces": {},
     "apiNames": {
-      "src/Recess.mad#wishInterval": "Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c a -> Wish c b",
-      "src/Recess.mad#clearTimeout": "TimerId -> {}",
-      "src/Recess.mad#wait": "Integer -> ({} -> {}) -> TimerId",
-      "src/Recess.mad#withIntervalOnComplete": "({} -> {}) -> Integer -> (({} -> {}) -> {}) -> {} -> {}",
-      "src/Recess.mad#setTimeout": "({} -> {}) -> Integer -> TimerId",
-      "src/Recess.mad#withInterval": "Integer -> (({} -> {}) -> {}) -> {} -> {}",
-      "src/Recess.mad#wishIntervalSource": "a -> Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c b"
+       "src/Recess.mad#clearTimeout": "TimerId -> {}",
+       "src/Recess.mad#setTimeout": "({} -> {}) -> Integer -> TimerId",
+       "src/Recess.mad#wait": "Integer -> ({} -> {}) -> TimerId",
+       "src/Recess.mad#wishInterval": "Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c a -> Wish c b",
+       "src/Recess.mad#wishIntervalSource": "a -> Integer -> ({} -> {}) -> (a -> b) -> (({} -> {}) -> a -> a) -> Wish c b",
+       "src/Recess.mad#withInterval": "Integer -> (({} -> {}) -> {}) -> {} -> {}",
+       "src/Recess.mad#withIntervalOnComplete": "({} -> {}) -> Integer -> (({} -> {}) -> {}) -> {} -> {}"
     },
-    "apiTypes": {
-      "src/Recess.mad#TimerId": [
-        "TimerId"
-      ]
-    }
+    "apiTypes": {"src/Recess.mad#TimerId": ["TimerId"]}
   },
-  "versionHash": "47cd76e43f74bbc2e1baaf194d07e1fa"
+  "versionHash": "3accddf64b1dd03abeb9b0b3e5a7ba44"
 }
